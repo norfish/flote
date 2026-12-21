@@ -1,0 +1,12 @@
+- insert:
+    - id: flote-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: flote
+        transport: stdio
+        command: flote
+        args:
+          - mcp
+        env:
+          PATH: !!js '`${process.env.HOME || ""}/.local/bin:${process.env.HOME || ""}/.volta/bin:/opt/homebrew/bin:/usr/local/bin:${process.env.PATH || "/usr/bin:/bin"}`'
+        failOnStartupError: false

@@ -1,0 +1,52 @@
+{
+  "name": "flote",
+  "version": "0.1.0",
+  "description": "Local-first memory, cross-agent session search, and handoff CLI/MCP for AI coding agents",
+  "type": "module",
+  "bin": {
+    "flote": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ai",
+    "agent",
+    "memory",
+    "handoff",
+    "mcp",
+    "cli",
+    "codex",
+    "claude",
+    "sqlite"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://github.com/norfish/flote#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/norfish/flote.git"
+  },
+  "bugs": {
+    "url": "https://github.com/norfish/flote/issues"
+  },
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "commander": "^12.1.0",
+    "gray-matter": "^4.0.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.9"
+  }
+}

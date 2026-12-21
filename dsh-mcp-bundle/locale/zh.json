@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Flote 共享记忆与接力 MCP",
+    "description": "连接本机 Flote stdio MCP 服务，在 DeepSeek Harness 中直接提供跨 Agent 长期记忆、跨工作区历史会话检索与任务接力（Handoff）工具（mcp__flote__*）。仅读写本机 ~/.flote 及项目 Git 记忆目录；关闭后将停止本地 stdio 进程并移除 mcp__flote__* 工具。"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.flote/
+.mote/
+.cross-memory/
+.trae/rules/flote.md
+.trae/rules/mote.md
+.trae/rules/cross-memory.md

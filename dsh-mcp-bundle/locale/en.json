@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Flote MCP",
+    "description": "Connects your local Flote stdio MCP server to expose cross-agent memory, multi-workspace session search, and task handoff tools (mcp__flote__*). Reads local data under ~/.flote and project git memory directories; disabling this bundle stops the local stdio server and removes mcp__flote__* tools from new turns."
+  }
+}
