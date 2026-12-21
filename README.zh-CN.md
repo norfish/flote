@@ -18,6 +18,16 @@ Flote 用本地 Markdown 保存全局记忆与按 Git 分支隔离的项目记�
 
 ## 安装
 
+### 方式一：一句话让 AI Agent 自动完成安装与初始化（推荐）
+
+把下面这句话直接发给你的 Codex / DeepSeek Harness / Claude Code / Kimi Code / Trae：
+
+```text
+帮我全局安装 @inkai/flote（npm install -g @inkai/flote），自动检测本机已使用的 AI Agent（codex / dsh / claude / kimi / trae）并执行对应的 flote setup <agent> 完成接入，在当前工作区执行 flote init，若本机 Node >= 22.22 则开启 flote sessions auto on，最后运行 flote --version 和 flote list 验证并向我汇报结果。
+```
+
+### 方式二：手动安装
+
 ```bash
 npm install -g @inkai/flote
 ```

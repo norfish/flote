@@ -18,6 +18,16 @@ Flote stores global and Git-branch-isolated memories as plain Markdown files, in
 
 ## Installation
 
+### Option 1: One-Prompt Setup (Recommended — ask your AI agent)
+
+Paste this single sentence into Codex, DeepSeek Harness, Claude Code, Kimi Code, or Trae:
+
+```text
+Install @inkai/flote globally (`npm install -g @inkai/flote`), detect which AI coding agents I use on this machine (codex, dsh, claude, kimi, trae) and run the matching `flote setup <agent>` commands, initialize this workspace with `flote init`, enable background session indexing (`flote sessions auto on`) if Node >= 22.22, and verify with `flote --version` and `flote list`.
+```
+
+### Option 2: Manual Installation
+
 ```bash
 npm install -g @inkai/flote
 ```
