@@ -1,6 +1,6 @@
 {
   "name": "@inkai/flote",
-  "version": "0.1.1-dev.0",
+  "version": "0.1.1",
   "description": "Local-first memory, cross-agent session search, and handoff CLI/MCP for AI coding agents",
   "type": "module",
   "bin": {
@@ -8,6 +8,7 @@
   },
   "files": [
     "dist",
+    "dsh-mcp-bundle",
     "README.md",
     "README.zh-CN.md",
     "LICENSE"
