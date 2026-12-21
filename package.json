@@ -1,5 +1,5 @@
 {
-  "name": "flote",
+  "name": "@inkai/flote",
   "version": "0.1.0",
   "description": "Local-first memory, cross-agent session search, and handoff CLI/MCP for AI coding agents",
   "type": "module",

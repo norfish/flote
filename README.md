@@ -15,6 +15,12 @@ Flote stores global and Git-branch-isolated memories as plain Markdown files, in
 ## Installation
 
 ```bash
+npm install -g @inkai/flote
+```
+
+Or install from source:
+
+```bash
 git clone https://github.com/norfish/flote.git && cd flote
 npm install
 npm run build

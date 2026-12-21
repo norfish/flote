@@ -15,6 +15,12 @@ Flote 用本地 Markdown 保存全局记忆与按 Git 分支隔离的项目记�
 ## 安装
 
 ```bash
+npm install -g @inkai/flote
+```
+
+或从源码构建安装：
+
+```bash
 git clone https://github.com/norfish/flote.git && cd flote
 npm install
 npm run build
