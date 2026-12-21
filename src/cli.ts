@@ -9,13 +9,14 @@ import { ensureAutoSync } from './sessions/auto.js';
 import { runInject } from './inject.js';
 import { runDistill } from './distill.js';
 import { cmdDream, type DreamCommandOptions } from './dream.js';
+import { VERSION } from './version.js';
 
 const program = new Command();
 
 program
   .name('flote')
   .description('Flote 为多个 AI Agent 提供本地共享记忆、历史会话检索与跨会话任务接力')
-  .version('0.1.0');
+  .version(VERSION);
 
 program
   .command('add')

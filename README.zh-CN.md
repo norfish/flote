@@ -1,5 +1,9 @@
 # Flote
 
+[![CI](https://github.com/norfish/flote/actions/workflows/ci.yml/badge.svg)](https://github.com/norfish/flote/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/%40inkai%2Fflote.svg)](https://www.npmjs.com/package/@inkai/flote)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 [English](./README.md) | **简体中文**
 
 **Flow + Note** — 让多个 AI Coding Agent 共享本地记忆、检索跨工作区历史会话，并一键接力（Handoff）任务上下文。

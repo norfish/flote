@@ -7,6 +7,7 @@ import { AGENTS } from './sessions/model.js';
 import { withIndex } from './sessions/api.js';
 import { ensureAutoSync } from './sessions/auto.js';
 import { search, recent, show, status } from './sessions/query.js';
+import { VERSION } from './version.js';
 import {
   createHandoff,
   handoffFilePath,
@@ -40,7 +41,7 @@ async function history(read: () => Promise<unknown>) {
 }
 
 export function createMcpServer(): McpServer {
-  const server = new McpServer({ name: 'flote', version: '0.1.0' });
+  const server = new McpServer({ name: 'flote', version: VERSION });
 
   server.tool('list_memories', '列出全部记忆（项目 + 全局）', {}, async () => {
     const memories = store.listAllMemories();

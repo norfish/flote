@@ -1,5 +1,9 @@
 # Flote
 
+[![CI](https://github.com/norfish/flote/actions/workflows/ci.yml/badge.svg)](https://github.com/norfish/flote/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/%40inkai%2Fflote.svg)](https://www.npmjs.com/package/@inkai/flote)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 **English** | [简体中文](./README.zh-CN.md)
 
 **Flow + Note** — Local-first memory, cross-agent session search, and task handoff CLI & MCP server for AI coding agents.
