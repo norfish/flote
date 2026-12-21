@@ -56,7 +56,17 @@ jobs:
         run: npm install -g npm@latest
 
       - name: Publish to npm via Trusted Publishing (OIDC)
-        run: npm publish --provenance --access public
+        run: |
+          PKG_VERSION="$(node -p "require('./package.json').version")"
+          if [[ "$PKG_VERSION" == *-* ]]; then
+            PRERELEASE="${PKG_VERSION#*-}"
+            DIST_TAG="${PRERELEASE%%.*}"
+            DIST_TAG="${DIST_TAG:-next}"
+            echo "Publishing prerelease $PKG_VERSION under dist-tag '$DIST_TAG'"
+            npm publish --provenance --access public --tag "$DIST_TAG"
+          else
+            npm publish --provenance --access public
+          fi
 
       - name: Create GitHub Release
         if: startsWith(github.ref, 'refs/tags/v')
@@ -64,5 +74,9 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if ! gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
-            gh release create "$GITHUB_REF_NAME" --generate-notes
+            if [[ "$GITHUB_REF_NAME" == *-* ]]; then
+              gh release create "$GITHUB_REF_NAME" --generate-notes --prerelease
+            else
+              gh release create "$GITHUB_REF_NAME" --generate-notes
+            fi
           fi
